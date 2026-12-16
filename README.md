@@ -1,4 +1,4 @@
-# Roblox story shorts with Claude Code
+.# Roblox story shorts with Claude Code
 
 A free Claude Code skill for making vertical Roblox story shorts in the style of the viral "In this town, ..." videos:
 a narrator tells a strange little story, and real Roblox characters act it out in real Roblox places.
